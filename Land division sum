@@ -1,0 +1,18 @@
+import java.util.Scanner;
+public class main
+{
+    public static void main (String args[])
+    {
+        Scanner sc= new Scanner (System.in);
+        int n = sc.nextInt();
+        if(n>=6 && n%2 ==0)
+        {
+            System.out.println("Possible");
+            System.out.println("2,2,"+(n-4));
+        }
+        else
+        {
+            System.out.println("Not Possible");
+        }
+    }
+}
